@@ -1,0 +1,309 @@
+{
+  "Basal Cell Carcinoma": {
+      "CommonName": "Basal Cell Carcinoma",
+      "ScientificName": "Basal Cell Carcinoma",
+      "Description": "Basal cell carcinoma is the most common form of skin cancer. It typically presents as a slow-growing, painless bump or lesion on the skin. It rarely spreads to other parts of the body but can be locally destructive if left untreated.",
+      "Uniqueness": "Slow-growing, painless bump or lesion on the skin.",
+      "Symptoms": [
+          "Painless Bump",
+          "Ulceration",
+          "Oozing",
+          "Crusted area"
+      ],
+      "LocationsAffected": [
+          "Face",
+          "Neck",
+          "Ears",
+          "Scalp"
+      ],
+      "Dangerous": true,
+      "SkinDeterioration": true,
+      "Itching": false,
+      "Inflammation": false,
+      "RashesOrRedness": false,
+      "Blisters": false,
+      "ScalpDeformation": true,
+      "Fever": false,
+      "Communicable": false,
+      "Remedies": [
+          "Surgical removal",
+          "Cryotherapy",
+          "Laser therapy"
+      ],
+      "Duration": "Can be locally destructive if not treated; early detection and treatment are crucial"
+  },
+  "Psoriasis": {
+      "CommonName": "Psoriasis",
+      "ScientificName": "Psoriasis",
+      "Description": "Psoriasis is a chronic autoimmune skin condition that leads to the rapid growth of skin cells. This results in thick, scaly, and often painful patches of skin. Psoriasis can occur anywhere on the body and may come and go over time.",
+      "Uniqueness": "Chronic autoimmune skin condition. Thick, scaly, and often painful patches of skin.",
+      "Symptoms": [
+          "Thickened, Scaly Skin",
+          "Red or Pink Plaques",
+          "Itching",
+          "Joint Pain"
+      ],
+      "LocationsAffected": [
+          "Elbows",
+          "Knees",
+          "Scalp",
+          "Back"
+      ],
+      "Dangerous": false,
+      "SkinDeterioration": true,
+      "Itching": true,
+      "Inflammation": true,
+      "RashesOrRedness": true,
+      "Blisters": false,
+      "ScalpDeformation": true,
+      "Fever": false,
+      "Communicable": false,
+      "Remedies": [
+          "Take regular warm baths with Epsom salts to soothe skin",
+          "Apply coconut oil or olive oil to moisturize dry areas",
+          "Expose skin to natural sunlight in moderation",
+          "Maintain a balanced diet and stay hydrated",
+          "Topical steroids",
+          "Phototherapy",
+          "Oral medications"
+      ],
+      "Duration": "Chronic condition with periods of remission and flare-ups; can be lifelong",
+      "Benign": false
+  },
+  "Acne": {
+      "CommonName": "Acne",
+      "ScientificName": "Acne vulgaris",
+      "Description": "Acne vulgaris is a common skin condition that leads to the development of pimples, blackheads, and whiteheads on the skin's surface.",
+      "Uniqueness": "Development of pimples, blackheads, and whiteheads on the skin's surface.",
+      "Symptoms": [
+          "Pimples",
+          "Blackheads",
+          "Whiteheads",
+          "Inflammation",
+          "Possible scarring"
+      ],
+      "LocationsAffected": [
+          "Face",
+          "Chest",
+          "Back"
+      ],
+      "Dangerous": false,
+      "SkinDeterioration": true,
+      "Itching": true,
+      "Inflammation": true,
+      "RashesOrRedness": true,
+      "Blisters": false,
+      "ScalpDeformation": false,
+      "Fever": false,
+      "Communicable": false,
+      "Remedies": [
+          "Topical treatments",
+          "Oral medications",
+          "Lifestyle changes"
+      ],
+      "Duration": "Varies; can persist into adulthood"
+  },
+  "Tinea Ringworm": {
+      "CommonName": "Tinea Ringworm",
+      "ScientificName": "Dermatophytosis",
+      "Description": "Tinea, commonly known as ringworm, is a fungal skin infection that leads to the development of circular, red, and itchy rashes on the skin's surface.",
+      "Uniqueness": "Circular, red, and itchy rashes on the skin's surface.",
+      "Symptoms": [
+          "Circular, red, and itchy rashes",
+          "Rashes or Redness",
+          "Blisters",
+          "Ring-shaped appearance"
+      ],
+      "LocationsAffected": [
+          "Skin"
+      ],
+      "Dangerous": false,
+      "SkinDeterioration": true,
+      "Itching": true,
+      "Inflammation": true,
+      "RashesOrRedness": true,
+      "Blisters": true,
+      "ScalpDeformation": false,
+      "Fever": false,
+      "Communicable": true,
+      "Remedies": [
+          "Antifungal medications",
+          "Topical treatments"
+      ],
+      "Duration": "Varies; can be treated within weeks"
+  },
+  "Warts Molluscum": {
+      "CommonName": "Warts Molluscum",
+      "ScientificName": "Molluscum contagiosum",
+      "Description": "Molluscum contagiosum is a viral skin infection that leads to the development of small, flesh-colored bumps on the skin's surface.",
+      "Uniqueness": "Small, flesh-colored bumps on the skin's surface.",
+      "Symptoms": [
+          "Flesh-colored or pearly papules with a central indentation",
+          "Itching",
+          "Inflammation"
+      ],
+      "LocationsAffected": [
+          "Face",
+          "Neck",
+          "Limbs",
+          "Trunk"
+      ],
+      "Dangerous": false,
+      "SkinDeterioration": true,
+      "Itching": true,
+      "Inflammation": true,
+      "RashesOrRedness": true,
+      "Blisters": false,
+      "ScalpDeformation": false,
+      "Fever": false,
+      "Communicable": true,
+      "Remedies": [
+          "Apply Apple Cider Vinegar",
+          "Cryotherapy"
+      ],
+      "Duration": "Varies, often resolves within months to a few years"
+  },
+  "Melanoma": {
+      "CommonName": "Melanoma",
+      "ScientificName": "Malignant Melanoma",
+      "Description": "Melanoma is a type of skin cancer that originates in melanocytes, the cells responsible for skin pigmentation. It is characterized by the development of abnormal moles or pigmented lesions on the skin, which can be cancerous.",
+      "Uniqueness": "Abnormal moles or pigmented lesions on the skin",
+      "Symptoms": [
+          "Change in mole appearance",
+          "Irregularly bordered mole",
+          "Color variation",
+          "Itching"
+      ],
+      "LocationsAffected": [
+          "Skin"
+      ],
+      "Dangerous": true,
+      "SkinDeterioration": true,
+      "Itching": true,
+      "Inflammation": false,
+      "RashesOrRedness": false,
+      "Blisters": false,
+      "ScalpDeformation": false,
+      "Fever": false,
+      "Communicable": false,
+      "Remedies": [
+          "Surgical removal",
+          "Chemotherapy",
+          "Immunotherapy"
+      ],
+      "Duration": "Can be life-threatening if not treated promptly; prognosis varies based on stage"
+  },
+  "Atopic Dermatitis": {
+      "CommonName": "Eczema",
+      "ScientificName": "Atopic Dermatitis",
+      "Description": "Atopic dermatitis, commonly known as eczema, is a chronic skin condition characterized by dry, itchy, and inflamed skin. It often affects individuals with a family history of allergies and asthma.",
+      "Uniqueness": "Dry, itchy, and inflamed skin. Family history of allergies and asthma.",
+      "Symptoms": [
+          "Itching",
+          "Inflammation",
+          "Blisters",
+          "Rashes or Redness",
+          "Skin Deterioration"
+      ],
+      "LocationsAffected": [
+          "Face",
+          "Neck",
+          "Elbows",
+          "Knees"
+      ],
+      "Dangerous": false,
+      "SkinDeterioration": true,
+      "Itching": true,
+      "Inflammation": true,
+      "RashesOrRedness": true,
+      "Blisters": false,
+      "ScalpDeformation": false,
+      "Fever": false,
+      "Communicable": false,
+      "Remedies": [
+          "Topical steroids",
+          "Moisturizers",
+          "Antihistamines"
+      ],
+      "Duration": "Varies; often a lifelong condition with periods of remission and flare-ups"
+  },
+  "BenignKeratosis": {
+      "CommonName": "Benign Keratosis",
+      "ScientificName": "Seborrheic Keratosis",
+      "Description": "Benign keratosis, also known as seborrheic keratosis, is a non-cancerous skin condition characterized by the appearance of brown, black, or tan growths with a waxy, scaly, or rough texture on the skin's surface.",
+      "Uniqueness": "Appearance of brown, black, or tan growths with a waxy, scaly, or rough texture on the skin.",
+      "Symptoms": [
+          "Brown, black, or tan growths",
+          "Waxy, scaly, or rough texture",
+          "Thickened, Scaly Skin"
+      ],
+      "LocationsAffected": [
+          "Skin"
+      ],
+      "Dangerous": false,
+      "SkinDeterioration": true,
+      "Itching": true,
+      "Inflammation": false,
+      "RashesOrRedness": false,
+      "Blisters": false,
+      "ScalpDeformation": false,
+      "Fever": false,
+      "Communicable": false,
+      "Remedies": [
+          "No treatment required unless for cosmetic reasons"
+      ],
+      "Duration": "Non-cancerous and persistent"
+  },
+  "SeborrheicKeratoses": {
+      "CommonName": "Seborrheic Keratoses",
+      "ScientificName": "Seborrheic Keratosis",
+      "Description": "Seborrheic keratoses are non-cancerous skin growths that often appear as brown, black, or light tan growths with a waxy, scaly, or slightly elevated appearance. They are typically harmless and may be found on various areas of the body.",
+      "Uniqueness": "Brown, black, or light tan growths with a waxy, scaly, or slightly elevated appearance.",
+      "Symptoms": [
+          "Brown, black, or tan growths",
+          "Waxy, scaly, or rough texture",
+          "Thickened, Scaly Skin"
+      ],
+      "LocationsAffected": [
+          "Skin"
+      ],
+      "Dangerous": false,
+      "SkinDeterioration": false,
+      "Itching": false,
+      "Inflammation": false,
+      "RashesOrRedness": false,
+      "Blisters": false,
+      "ScalpDeformation": false,
+      "Fever": false,
+      "Communicable": false,
+      "Remedies": [
+          "Usually not necessary; removal for cosmetic reasons"
+      ],
+      "Duration": "Permanent unless removed"
+  },
+  "MelanocyticNevi": {
+      "CommonName": "Melanocytic Nevi",
+      "ScientificName": "Melanocytic Nevus",
+      "Description": "Melanocytic nevi, commonly known as moles, are growths on the skin that develop from pigment-producing cells. Moles can vary in size, shape, and color and are usually benign, but some may require monitoring if they exhibit changes.",
+      "Uniqueness": "Moles. Pigment producing cells.",
+      "Symptoms": [
+          "Pigmented skin growths"
+      ],
+      "LocationsAffected": [
+          "Skin"
+      ],
+      "Dangerous": false,
+      "SkinDeterioration": false,
+      "Itching": false,
+      "Inflammation": false,
+      "RashesOrRedness": false,
+      "Blisters": false,
+      "ScalpDeformation": false,
+      "Fever": false,
+      "Communicable": false,
+      "Remedies": [
+          "Usually not necessary; removal for medical reasons if suspicious changes occur"
+      ],
+      "Duration": "Permanent unless removed"
+  }
+}
